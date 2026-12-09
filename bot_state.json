@@ -1,15 +1,30 @@
 {
  "last_signal": {
   "XAUUSD|swing": 1794427200000,
-  "BTCUSDT|scalp": 1795995900000
+  "BTCUSDT|scalp": 1796792400000
  },
- "open": [],
+ "open": [
+  {
+   "side": "BUY",
+   "entry": 47535.49,
+   "sl": 47275.19877631838,
+   "tp1": 47795.78122368162,
+   "tp2": 48056.07244736323,
+   "score": 5,
+   "rsi": 55.039985116432995,
+   "level": 47888.26,
+   "time": 1796792400000,
+   "symbol": "BTCUSDT",
+   "style": "scalp",
+   "last_checked": 1796792400000
+  }
+ ],
  "last_summary": "2026-12-05-13",
  "sweep_seen": {
   "PAXGUSDT": 1793969100000,
-  "BTCUSDT": 1796761800000,
-  "ETHUSDT": 1796761800000,
+  "BTCUSDT": 1796792400000,
+  "ETHUSDT": 1796792400000,
   "SOLUSDT": 1793969100000,
-  "XAUUSD": 1796761800000
+  "XAUUSD": 1796792400000
  }
 }
