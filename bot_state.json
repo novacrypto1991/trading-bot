@@ -17,16 +17,16 @@
    "time": 1796990400000,
    "symbol": "XAUUSD",
    "style": "swing",
-   "last_checked": 1798718400000,
+   "last_checked": 1798732800000,
    "tp1_hit": true
   }
  ],
  "last_summary": "2026-12-19-13",
  "sweep_seen": {
   "PAXGUSDT": 1793969100000,
-  "BTCUSDT": 1798738200000,
-  "ETHUSDT": 1798738200000,
+  "BTCUSDT": 1798757100000,
+  "ETHUSDT": 1798757100000,
   "SOLUSDT": 1793969100000,
-  "XAUUSD": 1798738200000
+  "XAUUSD": 1798757100000
  }
 }
