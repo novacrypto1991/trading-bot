@@ -17,30 +17,16 @@
    "time": 1796990400000,
    "symbol": "XAUUSD",
    "style": "swing",
-   "last_checked": 1798646400000,
+   "last_checked": 1798660800000,
    "tp1_hit": true
-  },
-  {
-   "side": "BUY",
-   "entry": 49756.0,
-   "sl": 49416.801984726066,
-   "tp1": 50095.198015273934,
-   "tp2": 50434.39603054787,
-   "score": 5,
-   "rsi": 75.01607728970072,
-   "level": 49249.99,
-   "time": 1798668000000,
-   "symbol": "BTCUSDT",
-   "style": "scalp",
-   "last_checked": 1798668000000
   }
  ],
  "last_summary": "2026-12-19-13",
  "sweep_seen": {
   "PAXGUSDT": 1793969100000,
-  "BTCUSDT": 1798668000000,
-  "ETHUSDT": 1798668000000,
+  "BTCUSDT": 1798684200000,
+  "ETHUSDT": 1798684200000,
   "SOLUSDT": 1793969100000,
-  "XAUUSD": 1798668000000
+  "XAUUSD": 1798684200000
  }
 }
